@@ -94,6 +94,22 @@ h1 span { color: var(--cream); text-shadow: .035em .035em 0 var(--ink); }
   .panel:hover .stk { transform: scale(1.1); }
 }
 
+/* Muusie */
+.lab { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 96px); align-items: center; padding: clamp(64px, 8vw, 120px) clamp(20px, 5.5vw, 96px); }
+.lab-name { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; font: 800 24px/1 var(--display); letter-spacing: -.02em; }
+.lab-name svg { width: 38px; height: 38px; color: var(--coral); }
+.lab h2 { font-size: clamp(38px, 4.7vw, 72px); }
+.lab h2 span { color: var(--coral); }
+.lab-copy { margin-top: 22px; max-width: 44ch; font-size: clamp(17px, 1.4vw, 20px); }
+.facts { margin: 0; border: 5px solid var(--ink); border-radius: 32px; overflow: hidden; background: #fff; box-shadow: 8px 8px 0 var(--ink); }
+.facts div { padding: 20px 26px; }
+.facts div + div { border-top: var(--edge); }
+.facts dt { font-size: 15px; font-weight: 700; color: #6B5F58; }
+.facts dd { margin: 2px 0 0; font: 800 clamp(19px, 1.6vw, 24px)/1.2 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+.facts .big { background: var(--mint); }
+.facts .big dt { color: var(--ink); }
+.facts .big dd { font-size: clamp(44px, 4.4vw, 64px); line-height: 1; }
+
 /* Footer */
 .foot { background: var(--ink); color: var(--cream); padding: 30px var(--gutter) env(safe-area-inset-bottom, 0px); }
 .foot :focus-visible { outline-color: var(--cream); }
@@ -150,6 +166,8 @@ h1 span { color: var(--cream); text-shadow: .035em .035em 0 var(--ink); }
   .panel + .panel { border-left: 0; border-top: 5px solid var(--ink); }
   .panel h2 { font-size: clamp(42px, 12.6vw, 64px); min-height: 0; }
   .phone { width: min(72%, 290px); margin-top: 28px; }
+  .lab { grid-template-columns: 1fr; }
+  .facts { margin-right: 8px; }
   .foot-row { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -207,6 +225,19 @@ h1 span { color: var(--cream); text-shadow: .035em .035em 0 var(--ink); }
         <img class="stk s2" src="media/ruums/crown.webp" alt="" loading="lazy">
         <p class="pill">Creators welcome</p>
       </article>
+  </section>
+  <section class="lab grid" aria-labelledby="lab-title">
+    <div>
+      <p class="lab-name"><svg viewBox="0 0 1667 1667" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 833.500 1 L 496 1 496 50.500 L 496 100 396.500 100 L 297 100 297 149.500 L 297 199 248 199 L 199 199 199 248 L 199 297 148.500 297 L 98 297 98 396 L 98 495 49 495 L 0 495 0 834 L 0 1173 49.500 1173 L 99 1173 99 1272 L 99 1371 149 1371 L 199 1371 199 1419.490 L 199 1467.981 247.750 1468.240 L 296.500 1468.500 296.759 1518.250 L 297.019 1568 396.509 1568 L 496 1568 496 1616.836 L 496 1665.671 660.457 1666.362 L 824.914 1667.052 997.957 1666.362 L 1171 1665.671 1171 1616.336 L 1171 1567 1270.500 1567 L 1370 1567 1370 1517.510 L 1370 1468.019 1418.750 1467.760 L 1467.500 1467.500 1467.760 1418.750 L 1468.019 1370 1518.510 1370 L 1569 1370 1569.006 1349.250 L 1569.011 1328.500 1567.913 1193.500 L 1566.816 1058.500 1566.528 1058.203 L 1566.240 1057.907 1315.870 966.878 L 1065.500 875.848 1064.785 875.159 L 1064.070 874.470 1315.096 752.041 L 1566.122 629.612 1566.426 629.056 L 1566.730 628.500 1567.115 462.500 L 1567.500 296.500 1517.750 296.241 L 1468 295.981 1468 247.491 L 1468 199 1419 199 L 1370 199 1370 149 L 1370 99 1270.500 99 L 1171 99 1171 50 L 1171 1 833.500 1 M 834 77 L 568 77 568 126.500 L 568 176 469 176 L 370 176 370 225.500 L 370 275 321.010 275 L 272.019 275 271.760 323.750 L 271.500 372.500 221.250 372.759 L 171 373.018 171 472.009 L 171 571 122 571 L 73 571 73 834 L 73 1097 122.500 1097 L 172 1097 172 1196 L 172 1295 222 1295 L 272 1295 272 1343.490 L 272 1391.981 320.750 1392.240 L 369.500 1392.500 369.759 1442.245 L 370.019 1491.990 469.259 1492.245 L 568.500 1492.500 568.759 1541.115 L 569.019 1589.730 698.259 1590.189 L 827.500 1590.649 963.741 1590.190 L 1099.981 1589.731 1100.241 1540.616 L 1100.500 1491.500 1199.750 1491.245 L 1299 1490.990 1299 1441.495 L 1299 1392 1348 1392 L 1397 1392 1397 1343 L 1397 1294 1447.500 1294 L 1498 1294 1497.982 1195.250 L 1497.964 1096.500 1426.232 1071.831 L 1354.500 1047.162 1111.717 963.414 L 868.934 879.666 869.749 878.851 L 870.565 878.035 1034.418 797.268 L 1198.272 716.500 1198.386 715.893 L 1198.500 715.286 1135.073 610.653 L 1071.647 506.020 1071.471 506.260 L 1071.295 506.500 1077.293 552.771 L 1083.291 599.043 1082.808 599.526 L 1082.325 600.009 1035.530 606.039 L 988.735 612.069 988.209 611.542 L 987.682 611.015 981.757 564.948 L 975.832 518.881 976.305 517.648 L 976.778 516.414 1023.389 510.477 L 1070 504.539 1069.995 502.019 L 1069.991 499.500 1064.500 457 L 1059.009 414.500 1059.005 411.750 L 1059 409 1060.250 408.996 L 1061.500 408.991 1104 403.517 L 1146.500 398.042 1150.112 397.457 L 1153.724 396.871 1154.353 400.806 L 1154.982 404.741 1221.004 538.121 L 1287.025 671.500 1288.385 671.500 L 1289.746 671.500 1393.372 620.500 L 1496.998 569.500 1496.999 470.750 L 1497 372 1447 372 L 1397 372 1397 323.510 L 1397 275.019 1348.250 274.760 L 1299.500 274.500 1299.241 224.750 L 1298.981 175 1199.491 175 L 1100 175 1100 126 L 1100 77 834 77 M 579.750 471.123 L 575.500 471.246 532 477.040 L 488.500 482.833 488.250 482.916 L 488 483 488 485.120 L 488 487.240 413 851.107 L 338 1214.973 338.002 1215.737 L 338.004 1216.500 384.752 1226.097 L 431.500 1235.693 432.103 1234.597 L 432.706 1233.500 514.089 901.320 L 595.473 569.140 595.676 569.343 L 595.879 569.546 601.598 614.523 L 607.318 659.500 607.952 660.243 L 608.586 660.986 655.414 654.947 L 702.242 648.908 702.519 649.204 L 702.796 649.500 708.806 696.324 L 714.815 743.149 715.160 743.493 L 715.504 743.837 762.321 737.821 L 809.138 731.804 809.601 732.268 L 810.065 732.731 816.079 779.112 L 822.094 825.494 822.797 826.086 L 823.500 826.678 870.500 820.561 L 917.500 814.445 917.299 812.472 L 917.098 810.500 911.356 765.276 L 905.614 720.053 906.057 719.633 L 906.500 719.214 952.340 713.361 L 998.179 707.507 999.283 706.825 L 1000.388 706.142 994.444 659.445 L 988.500 612.748 987.356 612.308 L 986.213 611.868 940.052 617.821 L 893.892 623.775 893.362 624.305 L 892.832 624.835 898.868 671.632 L 904.904 718.429 904.605 718.728 L 904.306 719.028 857.532 725.060 L 810.758 731.092 810.516 730.796 L 810.273 730.500 804.279 683.726 L 798.285 636.951 797.890 636.557 L 797.496 636.163 750.679 642.179 L 703.862 648.196 703.450 647.783 L 703.038 647.371 697.032 600.999 L 691.026 554.626 690.263 553.974 L 689.500 553.322 643.252 559.330 L 597.005 565.338 596.320 564.653 L 595.635 563.968 589.853 519.234 L 584.070 474.500 584.035 472.750 L 584 471 579.750 471.123"/></svg>Muusie</p>
+      <h2 id="lab-title">The AI lab <span>behind Ruums.</span></h2>
+      <p class="lab-copy">The best friendships start with &ldquo;wait, you play that too?&rdquo; So we build the spaces where that happens: games, music and just hanging out.</p>
+    </div>
+    <dl class="facts">
+      <div class="big"><dt>On the wishlist</dt><dd>18,000+</dd></div>
+      <div><dt>Team</dt><dd>Founders from X (Twitter), TikTok, Voodoo, Google, Blizzard and Ubisoft</dd></div>
+      <div><dt>Based in</dt><dd>Paris, New York and Los Angeles</dd></div>
+      <div><dt>Building</dt><dd>Ruums, out now on iOS and Android</dd></div>
+    </dl>
   </section>
 </main>
 
