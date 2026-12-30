@@ -6,12 +6,12 @@ Static website for Muusie, the AI lab building Ruums. Plain HTML, CSS and JS, no
 - Do not add a robots.txt that blocks crawling: crawlers must be able to read the noindex tag.
 
 ## Structure
-- `index.html`: home (hero, ruum vibes carousel, waitlist, footer parade)
-- `about.html`, `privacy.html`, `terms.html`, `contact.html`
+- `index.html`: the landing (opening walk, three panels on Ruums, Muusie and questions, campfire). It uses `css/`, `js/`, `img/`, `fonts/` and `video/`, first made for ruums.app (branch `site-ruums-app` of ruums-prototype).
+- `about.html`, `legal.html`, `contact.html`
+- `email/launch/`: images used by the launch email, keep them
 - `media/`: clips (540 x 810, H.264), posters, icons
 - `assets/js/`: GSAP 3.12.5, ScrollTrigger, Lenis 1.1.13
 - Fonts (Fraunces, Nunito, SIL OFL) are embedded in each page.
 
-## Settings (`index.html`, search for `var CONFIG`)
-- `testflightUrl`: public TestFlight link. Empty hides the beta button.
-- `waitlistEndpoint`: form endpoint for waitlist emails (for example Formspree). Empty shows a preview message.
+## Links
+App Store, Google Play and web links are in `js/config.js`. While one is empty, its button says the link will be ready soon.

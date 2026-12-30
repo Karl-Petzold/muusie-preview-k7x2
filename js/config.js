@@ -1,0 +1,9 @@
+// Everything that will change at launch lives here.
+window.RUUMS = {
+  // Paste the official links. While one is empty, its button says the link is on its way.
+  links: {
+    ios: '',      // https://apps.apple.com/app/id...
+    android: '',  // https://play.google.com/store/apps/details?id=...
+    web: ''       // the web version of Ruums, desktop and mobile
+  }
+};
