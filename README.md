@@ -14,4 +14,4 @@ Static website for Muusie, the AI lab building Ruums. Plain HTML, CSS and JS, no
 - Fonts (Fraunces, Nunito, SIL OFL) are embedded in each page.
 
 ## Links
-App Store, Google Play and web links are in `js/config.js`. While one is empty, its button says the link will be ready soon.
+App Store, Google Play and web links are in `js/config.js`. While one is empty, its button says the link will be ready soon. `ios: null` means Ruums is not on the App Store yet: its buttons are hidden and iPhones get the web version. Once it is out, also update "Where can I get it?" in `index.html` (page and JSON-LD) and the Ruums line in `about.html`.

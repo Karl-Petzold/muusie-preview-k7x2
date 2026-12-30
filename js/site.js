@@ -18,14 +18,18 @@
     else a.addEventListener('click', (e) => { e.preventDefault(); soon(); });
   });
   document.documentElement.dataset.os = device;
+  // not on the App Store yet: css hides its badge, and iPhones get the web version
+  const noIos = links.ios === null;
+  document.documentElement.classList.toggle('no-ios', noIos);
+  const direct = device === 'web' ? '' : noIos && device === 'ios' ? links.web : links[device];
   // the badge of this device comes first
   $$('.badges').forEach((b) => { if (device === 'android') b.prepend($('[data-store=android]', b)); });
 
   const pop = $('#getPop'), getBtn = $('#getBtn');
-  const openPop = (on) => { pop.hidden = !on; getBtn.setAttribute('aria-expanded', on); if (on) $('a', pop).focus({ preventScroll: true }); };
-  const get = () => { if (device !== 'web' && links[device]) location.href = links[device]; else openPop(pop.hidden); };
+  const openPop = (on) => { pop.hidden = !on; getBtn.setAttribute('aria-expanded', on); if (on) $$('a', pop).find((a) => a.offsetParent).focus({ preventScroll: true }); };
+  const get = () => { if (direct) location.href = direct; else openPop(pop.hidden); };
   getBtn.addEventListener('click', get);
-  $('#barBtn').addEventListener('click', () => { if (device !== 'web' && links[device]) location.href = links[device]; else { openPop(true); } });
+  $('#barBtn').addEventListener('click', () => { if (direct) location.href = direct; else { openPop(true); } });
   document.addEventListener('pointerdown', (e) => { if (!pop.hidden && !e.target.closest('.get-pop,#getBtn,#barBtn')) openPop(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pop.hidden) { openPop(false); getBtn.focus(); } });
 

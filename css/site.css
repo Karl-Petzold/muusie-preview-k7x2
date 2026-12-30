@@ -134,6 +134,7 @@ h2 span,h1 span,.line span{display:block}
 .os{display:inline-flex;align-items:center;gap:.36em;margin-right:.55em;vertical-align:-.16em}
 .os svg{height:1.1em;width:auto;display:block}
 .os svg:first-child{height:1.18em;margin-top:-.12em}
+.no-ios [data-store=ios],.no-ios .os svg:first-child,.no-ios[data-os=ios] .os,.no-ios[data-os=ios] [data-store=android]{display:none}
 [data-os=ios] .os svg:last-child,[data-os=android] .os svg:first-child{display:none}
 
 /* 3. interests */
