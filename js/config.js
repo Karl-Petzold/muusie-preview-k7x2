@@ -4,6 +4,6 @@ window.RUUMS = {
   links: {
     ios: null,    // null = not on the App Store yet, its buttons are hidden. Then https://apps.apple.com/app/id...
     android: 'https://play.google.com/store/apps/details?id=com.ruums.app', // early access
-    web: ''       // the web version of Ruums, desktop and mobile
+    web: 'https://ruums.app/' // the web version of Ruums, desktop and mobile
   }
 };
